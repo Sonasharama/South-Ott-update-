@@ -47,7 +47,7 @@ name = str(environ.get('name', 'DREAMXBOTZ'))
 ADMINS = [int(admin) if id_pattern.search(admin) else admin for admin in environ.get('ADMINS', '852190589').split()]
 
 # Channels to auto-index files from (Bot must be an admin in these channels)
-CHANNELS = [int(ch) if id_pattern.search(ch) else ch for ch in environ.get('CHANNELS', '-1006038488343 -1002435097024').split()]
+CHANNELS = [int(ch) if id_pattern.search(ch) else ch for ch in environ.get('CHANNELS', '-1006038488343').split()]
 
 # Logging & Storage Channels
 LOG_CHANNEL = int(environ.get('LOG_CHANNEL', '-1002116984433'))            # General activity & error logs
